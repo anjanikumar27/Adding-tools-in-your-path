@@ -1,0 +1,16 @@
+#Ensure you are in your home directory
+
+#Backup your .bashrc file incase of any errors
+cp .bashrc bashrc.bak
+
+#Using nano, open file and add path to your .bashrc file
+nano .bashrc
+
+#Underneath "# <<< conda initialize <<<" add the path of your file to .bashrc
+export PATH=$PATH:/root/apps/hisat2-2.2.1
+
+#Save modified buffer
+
+#Restart linux shell
+
+#Now you can simply type in tools name from anywhere in the shell and it will be called 
